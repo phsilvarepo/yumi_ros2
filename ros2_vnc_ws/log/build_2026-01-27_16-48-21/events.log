@@ -1,0 +1,116 @@
+[0.000000] (-) TimerEvent: {}
+[0.000138] (yumi_description) JobQueued: {'identifier': 'yumi_description', 'dependencies': OrderedDict()}
+[0.000181] (yumi_description) JobStarted: {'identifier': 'yumi_description'}
+[0.010260] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'cmake'}
+[0.012317] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/yumi_ros2/yumi_description', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/yumi_description'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('VNCDESKTOP', '54cbb65e964a:1 (ubuntu)'), ('QT_SCALE_FACTOR', '1'), ('USER', 'ubuntu'), ('SUPERVISOR_GROUP_NAME', 'vnc'), ('HOSTNAME', '54cbb65e964a'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/ubuntu/Desktop/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-qcTVmIfLK1,guid=7c970db0e566a2c5cf32b5a56978e789'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '885'), ('GNOME_KEYRING_CONTROL', '/home/ubuntu/.cache/keyring-U45SJ3'), ('COLCON_PREFIX_PATH', '/home/ubuntu/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('INSIDE_CAJA_PYTHON', ''), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/54cbb65e964a:@/tmp/.ICE-unix/72,unix/54cbb65e964a:/tmp/.ICE-unix/72'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('XDG_CURRENT_DESKTOP', 'MATE'), ('SUPERVISOR_ENABLED', '1'), ('SSH_AUTH_SOCK', '/home/ubuntu/.cache/keyring-U45SJ3/ssh'), ('ROSBRIDGE_PORT', '9091'), ('AMENT_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('TERMINATOR_UUID', 'urn:uuid:0c6a1182-8d67-437b-bec4-d04cb511a81c'), ('PASSWD', 'ubuntu'), ('SUPERVISOR_SERVER_URL', 'unix:///var/run/supervisor.sock'), ('SUPERVISOR_PROCESS_NAME', 'vnc'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('MATE_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('QT_FONT_DPI', '96')]), 'shell': False}
+[0.083887] (yumi_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099346] (-) TimerEvent: {}
+[0.157035] (yumi_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.168937] (yumi_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.200292] (-) TimerEvent: {}
+[0.257286] (yumi_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.265588] (yumi_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.266018] (yumi_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.266638] (yumi_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.270209] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.301318] (-) TimerEvent: {}
+[0.353059] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.360542] (yumi_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.360888] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.361289] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.364805] (yumi_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.402325] (-) TimerEvent: {}
+[0.503284] (-) TimerEvent: {}
+[0.518760] (yumi_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.604327] (-) TimerEvent: {}
+[0.631070] (yumi_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[0.705321] (-) TimerEvent: {}
+[0.781736] (yumi_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.787221] (yumi_description) StdoutLine: {'line': b'-- Generating done\n'}
+[0.789381] (yumi_description) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/yumi_description\n'}
+[0.795766] (yumi_description) CommandEnded: {'returncode': 0}
+[0.796297] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'build'}
+[0.797526] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ros2_ws/build/yumi_description', '--', '-j6', '-l6'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('VNCDESKTOP', '54cbb65e964a:1 (ubuntu)'), ('QT_SCALE_FACTOR', '1'), ('USER', 'ubuntu'), ('SUPERVISOR_GROUP_NAME', 'vnc'), ('HOSTNAME', '54cbb65e964a'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/ubuntu/Desktop/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-qcTVmIfLK1,guid=7c970db0e566a2c5cf32b5a56978e789'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '885'), ('GNOME_KEYRING_CONTROL', '/home/ubuntu/.cache/keyring-U45SJ3'), ('COLCON_PREFIX_PATH', '/home/ubuntu/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('INSIDE_CAJA_PYTHON', ''), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/54cbb65e964a:@/tmp/.ICE-unix/72,unix/54cbb65e964a:/tmp/.ICE-unix/72'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('XDG_CURRENT_DESKTOP', 'MATE'), ('SUPERVISOR_ENABLED', '1'), ('SSH_AUTH_SOCK', '/home/ubuntu/.cache/keyring-U45SJ3/ssh'), ('ROSBRIDGE_PORT', '9091'), ('AMENT_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('TERMINATOR_UUID', 'urn:uuid:0c6a1182-8d67-437b-bec4-d04cb511a81c'), ('PASSWD', 'ubuntu'), ('SUPERVISOR_SERVER_URL', 'unix:///var/run/supervisor.sock'), ('SUPERVISOR_PROCESS_NAME', 'vnc'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('MATE_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('QT_FONT_DPI', '96')]), 'shell': False}
+[0.806252] (-) TimerEvent: {}
+[0.837175] (yumi_description) CommandEnded: {'returncode': 0}
+[0.838188] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'install'}
+[0.847914] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ros2_ws/build/yumi_description'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('VNCDESKTOP', '54cbb65e964a:1 (ubuntu)'), ('QT_SCALE_FACTOR', '1'), ('USER', 'ubuntu'), ('SUPERVISOR_GROUP_NAME', 'vnc'), ('HOSTNAME', '54cbb65e964a'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/ubuntu/Desktop/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-qcTVmIfLK1,guid=7c970db0e566a2c5cf32b5a56978e789'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '885'), ('GNOME_KEYRING_CONTROL', '/home/ubuntu/.cache/keyring-U45SJ3'), ('COLCON_PREFIX_PATH', '/home/ubuntu/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('INSIDE_CAJA_PYTHON', ''), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/54cbb65e964a:@/tmp/.ICE-unix/72,unix/54cbb65e964a:/tmp/.ICE-unix/72'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('XDG_CURRENT_DESKTOP', 'MATE'), ('SUPERVISOR_ENABLED', '1'), ('SSH_AUTH_SOCK', '/home/ubuntu/.cache/keyring-U45SJ3/ssh'), ('ROSBRIDGE_PORT', '9091'), ('AMENT_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('TERMINATOR_UUID', 'urn:uuid:0c6a1182-8d67-437b-bec4-d04cb511a81c'), ('PASSWD', 'ubuntu'), ('SUPERVISOR_SERVER_URL', 'unix:///var/run/supervisor.sock'), ('SUPERVISOR_PROCESS_NAME', 'vnc'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('MATE_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/ros2_ws/install/yumi_moveit_config:/home/ubuntu/ros2_ws/install/yumi_description:/opt/ros/humble'), ('QT_FONT_DPI', '96')]), 'shell': False}
+[0.855223] (yumi_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.855398] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config\n'}
+[0.856452] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi.rviz\n'}
+[0.856667] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_zivid.rviz\n'}
+[0.856741] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_moveit2.rviz\n'}
+[0.856832] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch\n'}
+[0.857184] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch/test_yumi.launch.py\n'}
+[0.857343] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes\n'}
+[0.857619] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse\n'}
+[0.857930] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_6.stl\n'}
+[0.858132] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/.gitignore\n'}
+[0.858258] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_4.stl\n'}
+[0.858600] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body_without_cam.stl\n'}
+[0.858813] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_2.stl\n'}
+[0.858926] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_7.stl\n'}
+[0.859024] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_3.stl\n'}
+[0.859157] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body.stl\n'}
+[0.871294] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_1.stl\n'}
+[0.871569] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_5.stl\n'}
+[0.871639] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_6.stl\n'}
+[0.871937] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_4.stl\n'}
+[0.872506] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body_without_cam.stl\n'}
+[0.873188] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_2.stl\n'}
+[0.874120] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_7.stl\n'}
+[0.874421] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_3.stl\n'}
+[0.874614] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body.stl\n'}
+[0.886404] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_1.stl\n'}
+[0.886698] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_5.stl\n'}
+[0.887225] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper\n'}
+[0.887618] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse\n'}
+[0.887920] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/base.stl\n'}
+[0.888194] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/finger.stl\n'}
+[0.888341] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/base.stl\n'}
+[0.888913] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/finger.stl\n'}
+[0.889119] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/yumi_render.png\n'}
+[0.890652] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf\n'}
+[0.891273] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf\n'}
+[0.891513] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.pdf\n'}
+[0.891753] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers\n'}
+[0.892215] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.transmission.xacro\n'}
+[0.892737] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.xacro\n'}
+[0.892976] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.gazebo.xacro\n'}
+[0.893061] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.transmission.xacro\n'}
+[0.893139] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf.xacro\n'}
+[0.893273] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi_kinematic_chain.pdf\n'}
+[0.893337] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.xacro\n'}
+[0.893392] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util\n'}
+[0.893888] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/materials.xacro\n'}
+[0.894028] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/utilities.xacro\n'}
+[0.894154] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo\n'}
+[0.894671] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/yumi.gazebo.xacro\n'}
+[0.894840] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/gazebo.urdf.xacro\n'}
+[0.894939] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config\n'}
+[0.895470] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/moveit_cpp.yaml\n'}
+[0.895576] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/controllers.yaml\n'}
+[0.895689] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/yumi.srdf\n'}
+[0.895800] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/kinematics.yaml\n'}
+[0.895895] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/ompl_planning.yaml\n'}
+[0.896028] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/joint_limits.yaml\n'}
+[0.897105] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/package_run_dependencies/yumi_description\n'}
+[0.897572] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/parent_prefix_path/yumi_description\n'}
+[0.898008] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.sh\n'}
+[0.898185] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.dsv\n'}
+[0.898309] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.sh\n'}
+[0.898535] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.dsv\n'}
+[0.898659] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.bash\n'}
+[0.898780] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.sh\n'}
+[0.898881] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.zsh\n'}
+[0.899144] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.dsv\n'}
+[0.899310] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.dsv\n'}
+[0.899733] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/packages/yumi_description\n'}
+[0.900109] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.900279] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig.cmake\n'}
+[0.900475] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig-version.cmake\n'}
+[0.900585] (yumi_description) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.xml\n'}
+[0.902437] (yumi_description) CommandEnded: {'returncode': 0}
+[0.907243] (-) TimerEvent: {}
+[0.922528] (yumi_description) JobEnded: {'identifier': 'yumi_description', 'rc': 0}
+[0.923125] (-) EventReactorShutdown: {}

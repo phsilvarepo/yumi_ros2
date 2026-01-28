@@ -1,0 +1,84 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ubuntu/ros2_ws/build/yumi_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi.rviz
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_moveit2.rviz
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_zivid.rviz
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch/test_yumi.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body_without_cam.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/.gitignore
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body_without_cam.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_1.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_2.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_3.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_4.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_5.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_6.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_7.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/base.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/base.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/finger.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/finger.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_1.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_2.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_3.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_4.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_5.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_6.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_7.stl
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/yumi_render.png
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/gazebo.urdf.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/yumi.gazebo.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.gazebo.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.transmission.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/materials.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/utilities.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.pdf
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.transmission.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi_kinematic_chain.pdf
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/controllers.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/joint_limits.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/kinematics.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/moveit_cpp.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/ompl_planning.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/yumi.srdf
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/package_run_dependencies/yumi_description
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/parent_prefix_path/yumi_description
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.bash
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.zsh
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/packages/yumi_description
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig.cmake
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig-version.cmake
+-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.xml

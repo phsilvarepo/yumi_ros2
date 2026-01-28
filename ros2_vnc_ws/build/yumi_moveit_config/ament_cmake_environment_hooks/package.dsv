@@ -1,0 +1,4 @@
+source;share/yumi_moveit_config/local_setup.bash
+source;share/yumi_moveit_config/local_setup.dsv
+source;share/yumi_moveit_config/local_setup.sh
+source;share/yumi_moveit_config/local_setup.zsh

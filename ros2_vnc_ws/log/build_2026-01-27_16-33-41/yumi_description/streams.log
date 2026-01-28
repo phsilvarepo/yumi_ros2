@@ -1,0 +1,99 @@
+[0.017s] Invoking command in '/home/ubuntu/ros2_ws/build/yumi_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/yumi_ros2/yumi_description -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/yumi_description
+[0.087s] -- The C compiler identification is GNU 11.4.0
+[0.160s] -- The CXX compiler identification is GNU 11.4.0
+[0.168s] -- Detecting C compiler ABI info
+[0.257s] -- Detecting C compiler ABI info - done
+[0.266s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.266s] -- Detecting C compile features
+[0.267s] -- Detecting C compile features - done
+[0.270s] -- Detecting CXX compiler ABI info
+[0.365s] -- Detecting CXX compiler ABI info - done
+[0.373s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.373s] -- Detecting CXX compile features
+[0.374s] -- Detecting CXX compile features - done
+[0.377s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.561s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.674s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.817s] -- Configuring done
+[0.824s] -- Generating done
+[0.826s] -- Build files have been written to: /home/ubuntu/ros2_ws/build/yumi_description
+[0.834s] Invoked command in '/home/ubuntu/ros2_ws/build/yumi_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/yumi_ros2/yumi_description -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/yumi_description
+[0.834s] Invoking command in '/home/ubuntu/ros2_ws/build/yumi_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/yumi_description -- -j6 -l6
+[0.877s] Invoked command in '/home/ubuntu/ros2_ws/build/yumi_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/yumi_description -- -j6 -l6
+[0.880s] Invoking command in '/home/ubuntu/ros2_ws/build/yumi_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/yumi_description
+[0.888s] -- Install configuration: ""
+[0.888s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config
+[0.889s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi.rviz
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_zivid.rviz
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_moveit2.rviz
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch/test_yumi.launch.py
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes
+[0.890s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse
+[0.891s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_6.stl
+[0.891s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/.gitignore
+[0.891s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_4.stl
+[0.891s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body_without_cam.stl
+[0.892s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_2.stl
+[0.892s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_7.stl
+[0.892s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_3.stl
+[0.892s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body.stl
+[0.905s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_1.stl
+[0.905s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_5.stl
+[0.905s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_6.stl
+[0.906s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_4.stl
+[0.906s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body_without_cam.stl
+[0.907s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_2.stl
+[0.907s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_7.stl
+[0.908s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_3.stl
+[0.908s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body.stl
+[0.921s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_1.stl
+[0.921s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_5.stl
+[0.921s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper
+[0.922s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse
+[0.922s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/base.stl
+[0.923s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/finger.stl
+[0.923s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/base.stl
+[0.923s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/finger.stl
+[0.924s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/yumi_render.png
+[0.926s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf
+[0.926s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf
+[0.926s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.pdf
+[0.926s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers
+[0.926s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.transmission.xacro
+[0.927s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.xacro
+[0.927s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.gazebo.xacro
+[0.927s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.transmission.xacro
+[0.927s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf.xacro
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi_kinematic_chain.pdf
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.xacro
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/materials.xacro
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/utilities.xacro
+[0.928s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo
+[0.929s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/yumi.gazebo.xacro
+[0.929s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/gazebo.urdf.xacro
+[0.929s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config
+[0.929s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/moveit_cpp.yaml
+[0.930s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/controllers.yaml
+[0.930s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/yumi.srdf
+[0.930s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/kinematics.yaml
+[0.930s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/ompl_planning.yaml
+[0.930s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/joint_limits.yaml
+[0.931s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/package_run_dependencies/yumi_description
+[0.932s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/parent_prefix_path/yumi_description
+[0.932s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.sh
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.dsv
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.sh
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.dsv
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.bash
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.sh
+[0.933s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.zsh
+[0.934s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.dsv
+[0.934s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.dsv
+[0.934s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/packages/yumi_description
+[0.935s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.935s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig.cmake
+[0.935s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig-version.cmake
+[0.936s] -- Installing: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.xml
+[0.939s] Invoked command in '/home/ubuntu/ros2_ws/build/yumi_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/yumi_description

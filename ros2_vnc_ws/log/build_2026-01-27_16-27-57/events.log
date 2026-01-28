@@ -1,0 +1,169 @@
+[0.000000] (-) TimerEvent: {}
+[0.000079] (yumi_description) JobQueued: {'identifier': 'yumi_description', 'dependencies': OrderedDict()}
+[0.000113] (yumi_moveit_config) JobQueued: {'identifier': 'yumi_moveit_config', 'dependencies': OrderedDict()}
+[0.000132] (yumi_description) JobStarted: {'identifier': 'yumi_description'}
+[0.006068] (yumi_moveit_config) JobStarted: {'identifier': 'yumi_moveit_config'}
+[0.010532] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'cmake'}
+[0.012375] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/yumi_ros2/yumi_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/yumi_description'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.014255] (yumi_moveit_config) JobProgress: {'identifier': 'yumi_moveit_config', 'progress': 'cmake'}
+[0.015862] (yumi_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/yumi_ros2/yumi_moveit_config', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/yumi_moveit_config'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_moveit_config', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_moveit_config'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.067784] (yumi_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.069173] (yumi_moveit_config) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.100019] (-) TimerEvent: {}
+[0.123807] (yumi_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.123969] (yumi_moveit_config) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.131105] (yumi_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.131243] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199751] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.199915] (yumi_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.200928] (-) TimerEvent: {}
+[0.206793] (yumi_moveit_config) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.207047] (yumi_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.207123] (yumi_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.207179] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.207375] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.207450] (yumi_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.210406] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.210545] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.293124] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.293272] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.299737] (yumi_moveit_config) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.300009] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.300262] (yumi_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.300557] (yumi_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.300634] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.301009] (yumi_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.301133] (-) TimerEvent: {}
+[0.303692] (yumi_moveit_config) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.303800] (yumi_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.401950] (-) TimerEvent: {}
+[0.507608] (-) TimerEvent: {}
+[0.518165] (yumi_moveit_config) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.527519] (yumi_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.607505] (yumi_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.607652] (-) TimerEvent: {}
+[0.622179] (yumi_moveit_config) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.655113] (yumi_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[0.707938] (-) TimerEvent: {}
+[0.747869] (yumi_moveit_config) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.754045] (yumi_moveit_config) StdoutLine: {'line': b'-- Generating done\n'}
+[0.756753] (yumi_moveit_config) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/yumi_moveit_config\n'}
+[0.763646] (yumi_moveit_config) CommandEnded: {'returncode': 0}
+[0.765462] (yumi_moveit_config) JobProgress: {'identifier': 'yumi_moveit_config', 'progress': 'build'}
+[0.765518] (yumi_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ros2_ws/build/yumi_moveit_config', '--', '-j6', '-l6'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_moveit_config', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_moveit_config'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.808929] (-) TimerEvent: {}
+[0.818707] (yumi_moveit_config) CommandEnded: {'returncode': 0}
+[0.819518] (yumi_moveit_config) JobProgress: {'identifier': 'yumi_moveit_config', 'progress': 'install'}
+[0.831255] (yumi_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ros2_ws/build/yumi_moveit_config'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_moveit_config', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_moveit_config'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.840479] (yumi_moveit_config) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.841231] (yumi_moveit_config) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.841345] (yumi_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.842585] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/launch/demo.launch.py\n'}
+[0.849553] (yumi_description) StdoutLine: {'line': b'-- Generating done\n'}
+[0.852697] (yumi_description) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/yumi_description\n'}
+[0.857773] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/joint_limits.yaml\n'}
+[0.862660] (yumi_description) CommandEnded: {'returncode': 0}
+[0.865445] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'build'}
+[0.865525] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ros2_ws/build/yumi_description', '--', '-j6', '-l6'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.870644] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/kinematics.yaml\n'}
+[0.884623] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/moveit.rviz\n'}
+[0.899152] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/moveit_controllers.yaml\n'}
+[0.909502] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/ompl_planning.yaml\n'}
+[0.909661] (-) TimerEvent: {}
+[0.911020] (yumi_description) CommandEnded: {'returncode': 0}
+[0.911761] (yumi_description) JobProgress: {'identifier': 'yumi_description', 'progress': 'install'}
+[0.912420] (yumi_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ros2_ws/build/yumi_description'], 'cwd': '/home/ubuntu/ros2_ws/build/yumi_description', 'env': OrderedDict([('MAIL', '/var/mail/ubuntu'), ('USER', 'ubuntu'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'appmenu-gtk-module'), ('LC_CTYPE', 'C.UTF-8'), ('UBUNTU_MENUPROXY', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/ubuntu/ros2_ws/build/yumi_description'), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.920079] (yumi_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.920446] (yumi_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.920533] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/config/yumi.srdf\n'}
+[0.922260] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi.rviz\n'}
+[0.931783] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_moveit2.rviz\n'}
+[0.932134] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/.setup_assistant\n'}
+[0.942873] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/config/yumi_zivid.rviz\n'}
+[0.948540] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/ament_index/resource_index/package_run_dependencies/yumi_moveit_config\n'}
+[0.954854] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/launch/test_yumi.launch.py\n'}
+[0.956540] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/ament_index/resource_index/parent_prefix_path/yumi_moveit_config\n'}
+[0.967402] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body.stl\n'}
+[0.968770] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/environment/ament_prefix_path.sh\n'}
+[0.979582] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/body_without_cam.stl\n'}
+[0.980402] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/environment/ament_prefix_path.dsv\n'}
+[0.994097] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/environment/path.sh\n'}
+[0.994296] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/.gitignore\n'}
+[1.006109] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/environment/path.dsv\n'}
+[1.007575] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body.stl\n'}
+[1.009928] (-) TimerEvent: {}
+[1.017002] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/local_setup.bash\n'}
+[1.017330] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/body_without_cam.stl\n'}
+[1.026667] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_1.stl\n'}
+[1.026816] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/local_setup.sh\n'}
+[1.036315] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_2.stl\n'}
+[1.036580] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/local_setup.zsh\n'}
+[1.045743] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_3.stl\n'}
+[1.045902] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/local_setup.dsv\n'}
+[1.055549] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/package.dsv\n'}
+[1.055989] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_4.stl\n'}
+[1.064852] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_5.stl\n'}
+[1.065394] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/ament_index/resource_index/packages/yumi_moveit_config\n'}
+[1.075294] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_6.stl\n'}
+[1.076311] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/cmake/yumi_moveit_configConfig.cmake\n'}
+[1.085524] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/coarse/link_7.stl\n'}
+[1.086525] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/cmake/yumi_moveit_configConfig-version.cmake\n'}
+[1.095299] (yumi_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_moveit_config/share/yumi_moveit_config/package.xml\n'}
+[1.095463] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/base.stl\n'}
+[1.105910] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/base.stl\n'}
+[1.107084] (yumi_moveit_config) CommandEnded: {'returncode': 0}
+[1.110900] (-) TimerEvent: {}
+[1.127771] (yumi_moveit_config) JobEnded: {'identifier': 'yumi_moveit_config', 'rc': 0}
+[1.128087] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/coarse/finger.stl\n'}
+[1.128178] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/gripper/finger.stl\n'}
+[1.136239] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_1.stl\n'}
+[1.145454] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_2.stl\n'}
+[1.154935] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_3.stl\n'}
+[1.164013] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_4.stl\n'}
+[1.173456] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_5.stl\n'}
+[1.183267] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_6.stl\n'}
+[1.192552] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/link_7.stl\n'}
+[1.202517] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/meshes/yumi_render.png\n'}
+[1.211936] (-) TimerEvent: {}
+[1.213089] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/gazebo.urdf.xacro\n'}
+[1.222752] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Gazebo/yumi.gazebo.xacro\n'}
+[1.233264] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.gazebo.xacro\n'}
+[1.243215] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.transmission.xacro\n'}
+[1.253401] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Grippers/yumi_servo_gripper.xacro\n'}
+[1.264251] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/materials.xacro\n'}
+[1.275195] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/Util/utilities.xacro\n'}
+[1.286402] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.pdf\n'}
+[1.297230] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.transmission.xacro\n'}
+[1.308232] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf\n'}
+[1.312991] (-) TimerEvent: {}
+[1.328362] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.urdf.xacro\n'}
+[1.342582] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi.xacro\n'}
+[1.355488] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/urdf/yumi_kinematic_chain.pdf\n'}
+[1.368398] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/controllers.yaml\n'}
+[1.383206] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/joint_limits.yaml\n'}
+[1.392920] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/kinematics.yaml\n'}
+[1.404392] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/moveit_cpp.yaml\n'}
+[1.413965] (-) TimerEvent: {}
+[1.418250] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/ompl_planning.yaml\n'}
+[1.429518] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/moveit2_config/yumi.srdf\n'}
+[1.442392] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/package_run_dependencies/yumi_description\n'}
+[1.456471] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/parent_prefix_path/yumi_description\n'}
+[1.469640] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.sh\n'}
+[1.483103] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/ament_prefix_path.dsv\n'}
+[1.495259] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.sh\n'}
+[1.506117] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/environment/path.dsv\n'}
+[1.515450] (-) TimerEvent: {}
+[1.518449] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.bash\n'}
+[1.533598] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.sh\n'}
+[1.545936] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.zsh\n'}
+[1.558267] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/local_setup.dsv\n'}
+[1.571208] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.dsv\n'}
+[1.586323] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/ament_index/resource_index/packages/yumi_description\n'}
+[1.598053] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.609899] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig.cmake\n'}
+[1.616228] (-) TimerEvent: {}
+[1.623771] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/cmake/yumi_descriptionConfig-version.cmake\n'}
+[1.634730] (yumi_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/yumi_description/share/yumi_description/package.xml\n'}
+[1.648329] (yumi_description) CommandEnded: {'returncode': 0}
+[1.668565] (yumi_description) JobEnded: {'identifier': 'yumi_description', 'rc': 0}
+[1.669267] (-) EventReactorShutdown: {}
